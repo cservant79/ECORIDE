@@ -1,0 +1,14 @@
+// Custom.scss
+// Option A: Include all of Bootstrap
+@import url('https://fonts.googleapis.com/css2?family=Hind+Madurai:wght@300;400;500;600;700&display=swap');
+// Include any default variable overrides here (though functions won’t be available)
+$primary: #4EA159;
+$secondary: #FFFAF0;
+$dark: #584A3C;
+$black: #2F4F4F;
+$font-family-sans-serif: 'Montserrat', sans-serif !default;
+$font-family-serif: "Hind Madurai";
+
+@import "../node_modules/bootstrap/scss/bootstrap";
+
+// Then add additional custom code here
